@@ -21,7 +21,7 @@ This repository is the companion code of the paper *Learning When Not to Inspect
 
 *Figure 1 of the paper: weak scout, Fast-OK-Exit under a missed-NOK budget, pluggable inspector, conformal accept/review/reject layer.*
 
-Read the paper: [Learning When Not to Inspect (PDF)](./paper.pdf).
+Read the paper: [Learning When Not to Inspect (PDF)](./paper.pdf). The paper is © Rosepetal S.L.: it may be read, cited and shared unmodified, with attribution, for non-commercial research and teaching, as the notice on its first page says.
 
 An image goes through three stages:
 
