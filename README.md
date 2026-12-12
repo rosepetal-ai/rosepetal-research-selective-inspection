@@ -496,4 +496,10 @@ The same pages are published at <https://docs.rosepetal.ai/research/selective-in
 
 ## License
 
-License: TBD by the authors (see `LICENSE`).
+Selective Inspection is available under a dual licensing model:
+
+- **Open Source License:** [GNU AGPLv3](LICENSE).
+- **Commercial License:** the Rosepetal Enterprise License, available upon request for organizations requiring
+  alternative licensing terms.
+
+For commercial licensing inquiries, please contact licensing@rosepetal.ai. The paper keeps the terms on its first page.

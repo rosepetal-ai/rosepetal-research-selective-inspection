@@ -163,4 +163,4 @@ The repository reproduces the scout, the gate and the decision layer. It does no
 
 ## License
 
-The repository's `LICENSE` file reads: "License: TBD by the authors."
+The code is under a dual licence: the [GNU AGPLv3](https://www.gnu.org/licenses/agpl-3.0.html), or the Rosepetal Enterprise License for organizations that need other terms (licensing@rosepetal.ai). The repository's `LICENSE` file has the full statement. The paper keeps the terms on its first page.
